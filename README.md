@@ -1,6 +1,6 @@
 Obsessed with 3D since I was 8 years old.
 
-[lucasmartinic.com](https://lucasmartinic.com) · [X](https://x.com/lucas_martinic) · [LinkedIn](https://www.linkedin.com/in/lucas-martinic) · [Instagram](https://www.instagram.com/lucasmartinic/) · [Buy me a coffee ☕](https://donate.stripe.com/7sYdR97e62pT7CW4Qi7Vm00)
+[lucasmartinic.com](https://lucasmartinic.com) · [X](https://x.com/lucas_martinic) · [LinkedIn](https://www.linkedin.com/in/lucas-martinic) · [Instagram](https://www.instagram.com/lucasmartinic/) · [Buy me a coffee ☕](https://donate.stripe.com/4gMcN5fKC0hL5uO4Qi7Vm01)
 
 ### What I'm building
 
