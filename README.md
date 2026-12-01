@@ -28,5 +28,5 @@ Obsessed with 3D since I was 8 years old.
 
 ### Festival awards (Present Futures)
 
-- *Reflections of Little Red Dot* (2025): SXSW XR Experience Jury Prize, Venice Immersive Bisato d'Oro, Geneva Reflet d'Or
-- *Temporal World* (2022, lead developer): nominated for Best XR Experience at the European XR Awards (2023)
+- *Reflections of Little Red Dot* (Chloé Lee, 2025), Tech Director: SXSW XR Experience Jury Prize, Venice Immersive Bisato d'Oro, Geneva Reflet d'Or
+- *Temporal World* (Chloé Lee, 2022), Tech Director: nominated for Best XR Experience at the European XR Awards (2023)
